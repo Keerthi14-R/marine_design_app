@@ -1,0 +1,15 @@
+Parameter,Value,Unit
+Vessel Name,Ocean Titan Tug,
+Vessel Type,Tugboat,
+Length Overall (L_OA),34.5,m
+Length BP (L_BP),32.0,m
+Moulded Beam (B),11.8,m
+Design Draft (T),4.6,m
+Moulded Depth (D),5.8,m
+Block Coefficient (C_B),0.56,-
+Waterplane Coefficient (C_W),0.76,-
+Midship Coefficient (C_M),0.92,-
+Vertical Center of Gravity (KG),3.8,m
+Longitudinal Center of Gravity (LCG),15.5,m
+Service Speed,13.0,knots
+Engine Efficiency,0.80,-
